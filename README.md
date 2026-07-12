@@ -2,16 +2,12 @@
 
 ████████╗██████╗ ██╗   ██╗███████╗███╗   ██╗ ██████╗ ██████╗ ███████╗
 ╚══██╔══╝██╔══██╗██║   ██║██╔════╝████╗  ██║██╔═══██╗██╔══██╗██╔════╝
-██║   ██████╔╝██║   ██║█████╗  ██╔██╗ ██║██║   ██║██║  ██║█████╗
-██║   ██╔══██╗╚██╗ ██╔╝██╔══╝  ██║╚██╗██║██║   ██║██║  ██║██╔══╝
-██║   ██║  ██║ ╚████╔╝ ███████╗██║ ╚████║╚██████╔╝██████╔╝███████╗
-╚═╝   ╚═╝  ╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═════╝ ╚══════╝
-
-```
-          T R U E N O D E
-    Freedom through open networks
-```
-
+   ██║   ██████╔╝██║   ██║█████╗  ██╔██╗ ██║██║   ██║██║  ██║█████╗
+   ██║   ██╔══██╗╚██╗ ██╔╝██╔══╝  ██║╚██╗██║██║   ██║██║  ██║██╔══╝
+   ██║   ██║  ██║ ╚████╔╝ ███████╗██║ ╚████║╚██████╔╝██████╔╝███████╗
+   ╚═╝   ╚═╝  ╚═╝  ╚═══╝  ╚══════╝╚═╝  ╚═══╝ ╚═════╝ ╚═════╝ ╚══════╝
+                      T R U E N O D E
+               Freedom through open networks
 ```
 
 # TrueNode
@@ -41,11 +37,9 @@ The focus:
 ## 🧬 Philosophy
 
 ```
-
 Privacy is a right.
 Communication is a human need.
 Freedom requires open technology.
-
 ```
 
 TrueNode believes technology should give users more control — not less.
@@ -62,41 +56,32 @@ TrueNode works with:
 
 ### Languages
 ```
-
 Python
 Go
 JavaScript
-
 ```
 
 ### Frameworks
 ```
-
 Django
 Node.js
-
 ```
 
 ### Infrastructure
 ```
-
 Linux
 Docker
 Self-hosted systems
-
 ```
 
 ### Areas of Interest
-
 ```
-
 Privacy Tools
 P2P Networks
 VPN Infrastructure
 Tor Services
 Decentralized Communication
 Open Source Security
-
 ```
 
 ---
@@ -127,11 +112,9 @@ When communication depends on a small number of platforms, access and freedom ca
 TrueNode explores another path:
 
 ```
-
 Centralized → Decentralized
 Closed → Open
 Controlled → User-owned
-
 ```
 
 ---
@@ -171,10 +154,8 @@ The focus is not the person behind the code.
 The focus is the code, the ideas, and the network created together.
 
 ```
-
 A single node can connect millions.
 A single idea can change a network.
-
 ```
 
 ---
@@ -188,7 +169,5 @@ Start a discussion.
 Build something.
 
 ```
-
 The network grows when nodes connect.
-
 ```
