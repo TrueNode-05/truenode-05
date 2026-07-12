@@ -1,4 +1,3 @@
-```markdown
 ```
 
 ████████╗██████╗ ██╗   ██╗███████╗███╗   ██╗ ██████╗ ██████╗ ███████╗
@@ -192,5 +191,4 @@ Build something.
 
 The network grows when nodes connect.
 
-```
 ```
